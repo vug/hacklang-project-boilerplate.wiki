@@ -14,7 +14,7 @@
 - [hhvm/definition\-finder: Find definitions \(classes, functions, etc\) in PHP and Hack files](https://github.com/hhvm/definition-finder)
 
 ```
-php composer.phar require hhvm/hsl hhvm/hhast:4.15.5 hhvm/hhvm-autoload hhvm/type-assert facebook/hh-clilib facebook/hack-codegen facebook/fbexpect facebook/definition-finder 
+php composer.phar require hhvm/hsl hhvm/hhast:4.15.5 hhvm/hhvm-autoload hhvm/type-assert facebook/hh-clilib facebook/hack-codegen hhvm/hacktest facebook/fbexpect facebook/definition-finder 
 ```
 
 (Most recent version of `hhvm/hhast` was 4.20 which requires HHVM 4.21 which is not on Ubuntu yet hence chose specific version)
