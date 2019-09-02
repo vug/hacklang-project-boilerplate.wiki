@@ -12,6 +12,8 @@
 - [hhvm/hacktest: A unit testing framework for Hack](https://github.com/hhvm/hacktest)
   - [hhvm/fbexpect: A Hack library for writing unit tests expressively](https://github.com/hhvm/fbexpect)
 - [hhvm/definition\-finder: Find definitions \(classes, functions, etc\) in PHP and Hack files](https://github.com/hhvm/definition-finder)
+- [hhvm/difflib: Functions and classes for calculating the differences between two sequences of items\.](https://github.com/hhvm/difflib)
+- [hhvm/hsl\-experimental: Experimental features for the Hack Standard Library](https://github.com/hhvm/hsl-experimental)
 
 ```
 php composer.phar require hhvm/hsl hhvm/hhast:4.15.5 hhvm/hhvm-autoload hhvm/type-assert facebook/hh-clilib facebook/hack-codegen hhvm/hacktest facebook/fbexpect facebook/definition-finder 
