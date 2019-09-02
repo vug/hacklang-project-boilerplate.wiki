@@ -1,3 +1,5 @@
+* [Composer](https://getcomposer.org/) Dependency Manager for PHP
+
 # Hack Ecosystem
 
 - https://github.com/hhvm
@@ -8,7 +10,6 @@
 - [hhvm/hh\-clilib: Command Line Interface \(CLI\) Library for the Hack programming language](https://github.com/hhvm/hh-clilib)
 - [hhvm/hack\-codegen: Library to programatically generate Hack code and write it to signed files](https://github.com/hhvm/hack-codegen)
 - [hhvm/hacktest: A unit testing framework for Hack](https://github.com/hhvm/hacktest)
-  - `php composer.phar require --dev hhvm/hacktest facebook/fbexpect`
   - [hhvm/fbexpect: A Hack library for writing unit tests expressively](https://github.com/hhvm/fbexpect)
 - [hhvm/definition\-finder: Find definitions \(classes, functions, etc\) in PHP and Hack files](https://github.com/hhvm/definition-finder)
 
@@ -28,4 +29,6 @@ hhvm --version
 # Package management
 php composer.phar show --available hhvm/hhast
 php composer.phar help require
+# Update packages to latest versions
+php composer.phar update
 ```
